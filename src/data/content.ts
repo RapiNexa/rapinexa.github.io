@@ -232,8 +232,8 @@ export type NavbarContent = {
 export const NAVBAR: NavbarContent = {
   links: [
     { id: SECTION_IDS.layanan, label: "Layanan" },
-    { id: SECTION_IDS.maintenance, label: "Maintenance" },
     { id: SECTION_IDS.karya, label: "Karya" },
+    { id: SECTION_IDS.maintenance, label: "Maintenance" },
     { id: SECTION_IDS.caraKerja, label: "Cara Kerja" },
   ],
   whatsappLabel: "Hubungi kami",
