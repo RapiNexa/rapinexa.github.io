@@ -9,3 +9,7 @@
 # Documentation
 /docs/reactjs/
 /docs/projects/
+
+# AI Helps
+.claude/
+.agents/
